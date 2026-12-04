@@ -103,7 +103,7 @@ I enjoy working with hardware and software to build connected monitoring solutio
 
 ## 🌐 Connect With Me
 
-- **Portfolio:** https://raynaldorobert09-png.github.io/
+- **Portfolio:** [https://raynaldorobert09-png.github.io/](https://raynaldorobert09-png.github.io/Raynaldo-Robert/)
 - **LinkedIn:** https://www.linkedin.com/in/raynaldo-robert-b2a5a9268
 - **Email:** raynaldorobert09@gmail.com
 - **Location:** Kota Kinabalu, Sabah, Malaysia
